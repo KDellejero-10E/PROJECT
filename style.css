@@ -1,0 +1,130 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background: #f9f9f9;
+  color: #333;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  background: #13635f;
+  padding: 10px 0;
+}
+
+.tablink {
+  background: none;
+  border: none;
+  color: white;
+  padding: 14px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tablink:hover {
+  background: #0f4c45;
+}
+
+.tabcontent {
+  display: none;
+  padding: 20px;
+  animation: fadeEffect 0.5s;
+  max-width: 800px;
+  margin: 20px auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+@keyframes fadeEffect {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+h2 {
+  color: #13635f;
+  margin-bottom: 15px;
+}
+
+#mochi-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+#mochi-table th, 
+#mochi-table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+#mochi-table th {
+  background: #13635f;
+  color: white;
+}
+
+#mochi-table tr:hover {
+  background: #f6f6f6;
+}
+
+/* Form */
+form label {
+  font-weight: bold;
+  display: block;
+  margin-top: 10px;
+}
+
+form input, 
+form select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+form button {
+  margin-top: 15px;
+  background: #13635f;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #0f4c45;
+}
+
+#info {
+  margin-top: 20px;
+  font-style: italic;
+  font-size: 14px;
+  text-align: center;
+  color: #555;
+}
+
+#order-summary {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+#watermark {
+  position: fixed;
+  bottom: 10px;
+  right: 15px;
+  opacity: 0.2;
+  font-size: 14px;
+  font-weight: bold;
+  color: #13635f;
+  pointer-events: none;
+}
+
+

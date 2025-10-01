@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Ordering System</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+  <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+</head>
+<body>
+  <py-config>
+    packages = []
+  </py-config>
+
+  <div class="tabs">
+    <button class="tablink" id="menu-btn">Menu</button>
+    <button class="tablink" id="order-btn">Order</button>
+    <button class="tablink" id="details-btn">Details</button>
+  </div>
+
+  <div id="menu" class="tabcontent">
+    <h2 id="restaurant-name"></h2>
+    <p id="welcome-text"></p>
+
+    <table id="mochi-table">
+      <thead>
+        <tr>
+          <th>Mochi Name</th>
+          <th>Flavor</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody id="mochi-body"></tbody>
+    </table>
+
+    <div id="info">
+      <p id="location"></p>
+      <p id="hours"></p>
+    </div>
+  </div>
+
+  <div id="order" class="tabcontent" style="display:none;">
+    <h2>Place Your Order</h2>
+    <form id="order-form">
+      <label for="food">Select Food Item:</label>
+      <select id="food" name="food"></select><br><br>
+
+      <label for="name">Name:</label>
+      <input type="text" id="name" required><br><br>
+
+      <label for="address">Address:</label>
+      <input type="text" id="address" required><br><br>
+
+      <label for="contact">Contact Number:</label>
+      <input type="text" id="contact" required><br><br>
+
+      <button type="submit">Submit Order</button>
+    </form>
+  </div>
+
+  <div id="details" class="tabcontent" style="display:none;">
+    <h2>Order Summary</h2>
+    <div id="order-summary">No order yet.</div>
+  </div>
+
+  <div id="watermark">Keisha Dellejero | 10E</div>
+
+  <script type="py" src="main.py"></script>
+</body>
+</html>
